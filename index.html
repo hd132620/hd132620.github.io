@@ -660,6 +660,18 @@
       color: var(--muted);
       letter-spacing: 0;
     }
+    .cred-highlight {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 6px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: #92600B;
+      line-height: 1.45;
+    }
+    .cred-highlight i { font-size: 0.9em; }
+    [data-theme="dark"] .cred-highlight { color: #FCD34D; }
 
     /* ============================================
        8. About
@@ -838,6 +850,45 @@
       color: var(--accent-ink);
       white-space: nowrap;
     }
+
+    .pub-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .pub-award,
+    .pub-role {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: -0.005em;
+      white-space: nowrap;
+    }
+    /* Editor's Pick — 앰버 계열로 본문 인디고 팔레트와 대비 */
+    .pub-award {
+      background: linear-gradient(120deg, rgba(245, 158, 11, 0.16), rgba(217, 119, 6, 0.10));
+      border: 1px solid rgba(217, 119, 6, 0.38);
+      color: #92600B;
+    }
+    .pub-award i { font-size: 0.85em; }
+    [data-theme="dark"] .pub-award {
+      background: linear-gradient(120deg, rgba(251, 191, 36, 0.18), rgba(245, 158, 11, 0.10));
+      border-color: rgba(251, 191, 36, 0.36);
+      color: #FCD34D;
+    }
+    .pub-role {
+      background: var(--surface-2);
+      border: 1px solid var(--border-strong);
+      color: var(--ink);
+    }
+    .pub-role i { font-size: 0.82em; color: var(--accent); }
+
     .pub-item h3 {
       font-family: var(--font-serif);
       font-size: clamp(1.18rem, 2.3vw, 1.5rem);
@@ -858,6 +909,7 @@
       color: var(--muted);
       max-width: 62ch;
     }
+    .pub-item p strong { color: var(--ink); font-weight: 600; }
     .pub-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
 
     .link-chip {
@@ -1550,7 +1602,12 @@
           </li>
           <li>
             <span class="cred-value">2</span>
-            <span class="cred-label">학술 논문 게재 (SCIE 저널 1편)</span>
+            <span class="cred-label">
+              학술 논문 게재
+              <span class="cred-highlight">
+                <i class="fa-solid fa-award" aria-hidden="true"></i> Physics of Fluids Editor&rsquo;s Pick
+              </span>
+            </span>
           </li>
         </ul>
 
@@ -1659,6 +1716,14 @@
               <span class="pub-type">Journal</span>
             </div>
             <div>
+              <div class="pub-badges">
+                <span class="pub-award">
+                  <i class="fa-solid fa-award" aria-hidden="true"></i> Editor&rsquo;s Pick
+                </span>
+                <span class="pub-role">
+                  <i class="fa-solid fa-user-pen" aria-hidden="true"></i> 제1저자 · First Author
+                </span>
+              </div>
               <h3>Channel-assisted Fourier Neural Operator for High-fidelity Far-wake Prediction of a Wind Turbine under Yawed Conditions</h3>
               <p class="pub-venue">Physics of Fluids (AIP Publishing) &middot; Vol. 37, Issue 9, 097143</p>
               <p>
@@ -1667,6 +1732,7 @@
                 주입하고 깊이별 분리 스펙트럴 합성곱과 잔차 강화 푸리에 계층을 결합하여, 파라미터 수를 기존 FNO의
                 약 23% 수준으로 줄이면서 고해상도 격자에서 0.89%의 오차를 달성했습니다. 단일 GPU에서 밀리초 단위
                 추론이 가능해 디지털 트윈 기반 웨이크 스티어링과 요 제어에 활용될 수 있습니다.
+                본 연구는 <strong>Physics of Fluids의 Editor&rsquo;s Pick</strong>으로 선정되었습니다.
               </p>
               <div class="pub-links">
                 <a href="https://ui.adsabs.harvard.edu/abs/2025PhFl...37i7143L/abstract"
