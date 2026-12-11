@@ -897,6 +897,20 @@
       letter-spacing: -0.022em;
       margin-bottom: 8px;
     }
+    .pub-authors {
+      font-size: 0.88rem;
+      color: var(--text);
+      line-height: 1.6;
+      margin-bottom: 6px;
+    }
+    .pub-authors strong {
+      color: var(--ink);
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-color: var(--accent-line);
+      text-underline-offset: 3px;
+    }
+    .pub-authors .corr { color: var(--muted); font-size: 0.92em; }
     .pub-venue {
       font-size: 0.85rem;
       color: var(--accent);
@@ -1172,6 +1186,13 @@
       transition: color 0.25s var(--ease), gap 0.25s var(--ease);
     }
     .project-links a:hover { color: var(--accent); gap: 10px; }
+    .project-private {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.8rem;
+      color: var(--faint);
+    }
 
     /* ============================================
        12. Skills
@@ -1552,12 +1573,12 @@
         </div>
 
         <h1 class="hero-title reveal">Eunchan <em>Lee</em></h1>
-        <p class="hero-role reveal">AI Research Engineer · Physics-informed Machine Learning</p>
+        <p class="hero-role reveal">AI Research Engineer · Scientific Machine Learning</p>
 
         <p class="hero-lead reveal">
           물리와 인공지능이 만나는 지점에서 연구합니다.
-          머신러닝 엔지니어링부터 전산유체역학 연구까지 <strong>다양한 영역을 넘나든 경험</strong>과
-          <strong>Physics 분야의 깊은 전문성</strong>을 바탕으로,
+          예약 플랫폼 백엔드와 의료 ML 모델을 거쳐 <strong>AI 기반 수치해석 가속화</strong>까지 &mdash;
+          <strong>다양한 영역을 넘나든 경험</strong>과 <strong>Physics 분야의 깊은 전문성</strong>을 바탕으로
           현상을 이해하고 예측하는 AI 모델을 만듭니다.
         </p>
 
@@ -1590,24 +1611,24 @@
         <ul class="credential-strip reveal" style="margin-bottom: clamp(56px, 8vw, 88px);">
           <li>
             <span class="cred-value">M.S.</span>
-            <span class="cred-label">KAIST 항공우주공학 석사</span>
-          </li>
-          <li>
-            <span class="cred-value">2020&ndash;22</span>
-            <span class="cred-label">산업계 ML 엔지니어 경력</span>
-          </li>
-          <li>
-            <span class="cred-value">8+</span>
-            <span class="cred-label">주요 프로젝트</span>
+            <span class="cred-label">KAIST 항공우주공학 석사 (2026)</span>
           </li>
           <li>
             <span class="cred-value">2</span>
             <span class="cred-label">
-              학술 논문 게재
+              SCIE 제1저자 논문
               <span class="cred-highlight">
-                <i class="fa-solid fa-award" aria-hidden="true"></i> Physics of Fluids Editor&rsquo;s Pick
+                <i class="fa-solid fa-award" aria-hidden="true"></i> Physics of Fluids &middot; Editor&rsquo;s Pick
               </span>
             </span>
+          </li>
+          <li>
+            <span class="cred-value">2020&ndash;22</span>
+            <span class="cred-label">서버·머신러닝 실무 2년 4개월</span>
+          </li>
+          <li>
+            <span class="cred-value">10+</span>
+            <span class="cred-label">주요 프로젝트</span>
           </li>
         </ul>
 
@@ -1623,18 +1644,19 @@
               AI 리서치 엔지니어입니다.
             </p>
             <p>
-              KAIST에서 전산유체역학(CFD)과 인공지능(AI)의 융합을 통해, 유체 흐름을 정밀하게 예측하는
-              <strong>물리 기반 딥러닝 모델</strong>을 연구했습니다. 복잡한 유동 현상을 데이터 기반으로 해석하고,
-              기존의 물리 기반 해석을 뛰어넘는 혁신적인 AI 모델을 개발하는 데 집중해왔습니다.
-              특히 실제 산업 및 도시 환경에서 발생하는 다양한 유체 문제를 해결하기 위해 최신 머신러닝 기법을
-              활용한 연구를 수행하며, 과학적 발견과 실질적 엔지니어링 문제 해결에 기여하고자 합니다.
+              KAIST 항공우주공학과에서 <strong>신경망 연산자(Neural Operator)</strong>로 고비용 유동 해석을
+              가속하는 연구를 수행했습니다. 요(yaw) 상태 풍력터빈의 원거리 후류를 실시간·고해상도로 예측하는 CFNO,
+              직교하는 2차원 평면 관측만으로 3차원 후류를 복원하고 시간 예측까지 수행하는 ReCUFNO를 제안했으며,
+              두 연구 모두 <strong>Physics of Fluids에 제1저자로 게재</strong>되었습니다. 외부 프레임워크 없이
+              C로 2D 유체 솔버를 직접 구현하는 등, 데이터 기반 모델 이면의 수치해석까지 깊이 이해하는 것을
+              중요하게 생각합니다.
             </p>
             <p>
-              카카오헬스케어(구. Linewalks)와 테이블매니저에서의 머신러닝 엔지니어 경험, 그리고 KAIST에서의
-              물리 기반 AI 연구까지 <strong>다양한 분야를 넘나들며 경험</strong>을 쌓아왔습니다. 이를 바탕으로
-              데이터와 알고리즘, 그리고 실제 문제 해결의 가치를 누구보다 깊이 이해하고 있습니다.
-              새로운 기술을 배우고 적용하는 것을 두려워하지 않으며, 동료들과의 협업을 통해 함께 성장하는 것을
-              중요하게 생각합니다.
+              연구에 앞서 더매니저(구 테이블매니저)에서 예약 플랫폼 백엔드와 수요 예측 모델을, 카카오헬스케어에서
+              365일 내 심근경색 예측 모델을 단독으로 담당하며 <strong>2년 4개월간 서버·머신러닝 실무</strong>를
+              경험했습니다. 이렇게
+              <strong>다양한 분야를 넘나든 경험</strong>을 바탕으로, 연구가 실제 시스템으로 이어지는 과정 전체를
+              이해하고 설계할 수 있습니다.
             </p>
           </div>
 
@@ -1647,15 +1669,19 @@
               </li>
               <li>
                 <span class="profile-key">Research Focus</span>
-                <span class="profile-val">Physics-informed ML · CFD · Scientific Computing</span>
+                <span class="profile-val">Neural Operators · Wind Turbine Wakes · Scientific Computing</span>
               </li>
               <li>
                 <span class="profile-key">Education</span>
-                <span class="profile-val">M.S. Aerospace Engineering, KAIST</span>
+                <span class="profile-val">M.S. Aerospace Engineering, KAIST (2026)</span>
+              </li>
+              <li>
+                <span class="profile-key">Publications</span>
+                <span class="profile-val">SCIE 제1저자 2편 · Physics of Fluids</span>
               </li>
               <li>
                 <span class="profile-key">Core Stack</span>
-                <span class="profile-val">PyTorch · TensorFlow · Python · C/C++</span>
+                <span class="profile-val">PyTorch · Python · C/C++ · PETSc · MPI</span>
               </li>
               <li>
                 <span class="profile-key">Based in</span>
@@ -1681,19 +1707,19 @@
 
         <div class="focus-grid stagger">
           <article class="focus-card reveal" style="--i:0">
-            <div class="focus-icon"><i class="fa-solid fa-atom" aria-hidden="true"></i></div>
-            <h3>Physics-informed AI</h3>
-            <p>지배 방정식과 물리 법칙을 학습 구조에 내재화하여, 데이터가 부족한 영역에서도 일반화되는 모델을 설계합니다.</p>
+            <div class="focus-icon"><i class="fa-solid fa-wind" aria-hidden="true"></i></div>
+            <h3>Neural Operators for Fluids</h3>
+            <p>Fourier Neural Operator 기반 모델로 고비용 LES 해석을 밀리초 단위 추론으로 대체하고, 희소한 관측으로부터 3차원 유동장을 복원합니다.</p>
           </article>
           <article class="focus-card reveal" style="--i:1">
-            <div class="focus-icon"><i class="fa-solid fa-wind" aria-hidden="true"></i></div>
-            <h3>Computational Fluid Dynamics</h3>
-            <p>난류 유동과 같은 복잡계 현상을 수치해석과 딥러닝으로 해석하고, 고비용 시뮬레이션을 대체하는 서로게이트 모델을 연구합니다.</p>
+            <div class="focus-icon"><i class="fa-solid fa-atom" aria-hidden="true"></i></div>
+            <h3>Scientific Computing</h3>
+            <p>C·PETSc·MPI로 유체 솔버를, RK4 적분기로 물리 시뮬레이터를 직접 구현하며 수치해석의 원리부터 이해합니다.</p>
           </article>
           <article class="focus-card reveal" style="--i:2">
             <div class="focus-icon"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></div>
-            <h3>ML Engineering</h3>
-            <p>의료·커머스 도메인에서 데이터 파이프라인부터 모델 서빙까지, 실제 서비스로 이어지는 ML 시스템을 구축한 경험이 있습니다.</p>
+            <h3>ML &amp; Backend Engineering</h3>
+            <p>예약 플랫폼 서버, 수요 예측 파이프라인, 의료 예측 모델까지 실제 서비스로 이어지는 시스템을 구축했습니다.</p>
           </article>
         </div>
 
@@ -1706,10 +1732,39 @@
         <header class="section-head reveal">
           <span class="section-num">02 / Publications</span>
           <h2>Publications</h2>
-          <p class="section-sub">유체 현상에 대한 이해를 딥러닝으로 확장한 연구 성과입니다. 뉴럴 오퍼레이터를 활용한 고정밀 유동 예측을 중심으로 연구하고 있습니다.</p>
+          <p class="section-sub">유체 현상에 대한 이해를 딥러닝으로 확장한 연구 성과입니다. Physics of Fluids(JCR 상위 6%) 제1저자 논문 2편을 포함해, 신경망 연산자 기반 고정밀 유동 예측을 중심으로 연구했습니다.</p>
         </header>
 
         <div class="pub-list">
+          <article class="pub-item reveal">
+            <div class="pub-year">
+              2026
+              <span class="pub-type">Journal</span>
+            </div>
+            <div>
+              <div class="pub-badges">
+                <span class="pub-role">
+                  <i class="fa-solid fa-user-pen" aria-hidden="true"></i> 제1저자 · First Author
+                </span>
+              </div>
+              <h3>Joint Reconstruction and Temporal Prediction of Three-dimensional Wind Turbine Wakes Using Fourier Neural Operators</h3>
+              <p class="pub-authors"><strong>Eunchan Lee</strong>, L. P. Chamorro, Sang Lee <span class="corr">(교신저자)</span></p>
+              <p class="pub-venue">Physics of Fluids (AIP Publishing) &middot; 2026</p>
+              <p>
+                직교하는 2차원 평면 관측 두 장만으로 3차원 후류 속도장을 복원하고 시간 예측까지 함께 수행하는
+                ReCUFNO를 제안했습니다. 재구성 채널 보조 층과 Fourier 연산자 예측, UNet 기반 공간 정제를 결합했고,
+                예측한 볼륨을 다시 평면 입력으로 되돌리는 롤아웃으로 2D 입력과 3D 출력의 불일치를 해결했습니다.
+                요 상태 LES 데이터에서 단일 스텝 오차 약 5%, SSIM 0.66을 얻었습니다.
+              </p>
+              <div class="pub-links">
+                <a href="https://doi.org/10.1063/5.0325547"
+                   target="_blank" rel="noopener" class="link-chip">
+                  <i class="fa-solid fa-file-lines" aria-hidden="true"></i> DOI: 10.1063/5.0325547
+                </a>
+              </div>
+            </div>
+          </article>
+
           <article class="pub-item reveal">
             <div class="pub-year">
               2025
@@ -1725,7 +1780,8 @@
                 </span>
               </div>
               <h3>Channel-assisted Fourier Neural Operator for High-fidelity Far-wake Prediction of a Wind Turbine under Yawed Conditions</h3>
-              <p class="pub-venue">Physics of Fluids (AIP Publishing) &middot; Vol. 37, Issue 9, 097143</p>
+              <p class="pub-authors"><strong>Eunchan Lee</strong>, Sang Lee <span class="corr">(교신저자)</span></p>
+              <p class="pub-venue">Physics of Fluids (AIP Publishing) &middot; Vol. 37, Issue 9, 097143 &middot; 2025.09</p>
               <p>
                 요(yaw) 조건에 놓인 풍력터빈의 원거리 후류(far wake)를 고해상도로 실시간 예측하는
                 Channel-assisted Fourier Neural Operator(CFNO)를 제안했습니다. 요 각도를 채널 보조 계층으로
@@ -1735,11 +1791,26 @@
                 본 연구는 <strong>Physics of Fluids의 Editor&rsquo;s Pick</strong>으로 선정되었습니다.
               </p>
               <div class="pub-links">
-                <a href="https://ui.adsabs.harvard.edu/abs/2025PhFl...37i7143L/abstract"
+                <a href="https://doi.org/10.1063/5.0287914"
                    target="_blank" rel="noopener" class="link-chip">
-                  <i class="fa-solid fa-file-lines" aria-hidden="true"></i> Journal Article
+                  <i class="fa-solid fa-file-lines" aria-hidden="true"></i> DOI: 10.1063/5.0287914
                 </a>
               </div>
+            </div>
+          </article>
+
+          <article class="pub-item reveal">
+            <div class="pub-year">
+              2025
+              <span class="pub-type">Conference</span>
+            </div>
+            <div>
+              <h3>Reduced Order Prediction of Urban Boundary Layers</h3>
+              <p class="pub-authors">Yedam Lee, <strong>Eunchan Lee</strong>, Yongjae Lee, Hyebin Kim, Haechan Kim, Sang Lee</p>
+              <p class="pub-venue">Asia-Pacific International Symposium on Aerospace Technology (APISAT) &middot; 2025</p>
+              <p>
+                도심 대기경계층 유동을 차수 축소(reduced-order) 모델로 예측하는 연구입니다.
+              </p>
             </div>
           </article>
 
@@ -1749,8 +1820,14 @@
               <span class="pub-type">Conference</span>
             </div>
             <div>
+              <div class="pub-badges">
+                <span class="pub-role">
+                  <i class="fa-solid fa-user-pen" aria-hidden="true"></i> 제1저자 · First Author
+                </span>
+              </div>
               <h3>Prediction of Turbulent Flow in Urban Areas Using Artificial Neural Networks</h3>
-              <p class="pub-venue">The Society for Aerospace System Engineering (SASE)</p>
+              <p class="pub-authors"><strong>이은찬</strong>, 이예담, 김혜빈, 김용재, 양병헌, 이상봉</p>
+              <p class="pub-venue">항공우주시스템공학회(SASE) 2024년도 추계학술대회</p>
               <p>
                 인공 신경망 기반 도심 지역의 난류 유동 예측 연구입니다. 도시 환경에서의 복잡한 유동 현상을
                 딥러닝을 통해 예측하고 모델링하는 방법을 제시했습니다.
@@ -1784,24 +1861,26 @@
               <article class="tl-item reveal">
                 <p class="tl-date">2021.05 &mdash; 2022.05</p>
                 <h3>Machine Learning Engineer</h3>
-                <p class="tl-org">Kakao Healthcare (구. Linewalks)</p>
+                <p class="tl-org">Kakao Healthcare (구 Linewalks) &middot; ML Group</p>
                 <ul>
-                  <li>MDwalks EXI Cardio &ndash; 365일 내 심근경색 예측 모델 개발</li>
-                  <li>AngularGrad optimizer 개발 및 TensorFlow 구현체 오픈소스 공개</li>
-                  <li>최신 ML 기술 Follow-up 및 내부 모델 개발 실험</li>
-                  <li>의료 데이터 분석 및 AI 모델 개발</li>
+                  <li>MDwalks EXI Cardio &ndash; 365일 내 심근경색 예측 모델 단독 담당 (분석·전처리·모델링·튜닝)</li>
+                  <li>SQL 중심 최적화로 12시간 걸리던 전처리를 30분으로 단축</li>
+                  <li>Monte Carlo 시뮬레이션으로 임상시험 통과 확률을 산출해 C-level 의사결정 근거 제공</li>
+                  <li>AngularGrad 옵티마이저 TensorFlow 포팅 및 오픈소스 공개</li>
+                  <li>MLOps 유지보수 및 신기능 설계·개발</li>
                 </ul>
               </article>
 
               <article class="tl-item reveal">
                 <p class="tl-date">2020.01 &mdash; 2021.04</p>
                 <h3>Backend Developer / ML Engineer</h3>
-                <p class="tl-org">테이블매니저(주)</p>
+                <p class="tl-org">더매니저(주) 개발팀 (구 테이블매니저)</p>
                 <ul>
-                  <li>고객사 수요 예측 기능 개발 (AWS EC2, Elasticsearch, ML Model, Backend, Frontend)</li>
-                  <li>2020 AI 챔피언십 참여 (BC 카드 &ndash; 소상공인 업종별 단골 고객 분석)</li>
-                  <li>RFM을 이용한 고객분류모델 개발</li>
-                  <li>테이블매니저 백엔드 개발</li>
+                  <li>고객사 향후 7일 주문 수 예측 모델 단독 개발 &ndash; EC2·Lambda 기반 파이프라인 자동화, 사내 특허 등록</li>
+                  <li>예약 플랫폼 백엔드 개발 &ndash; 로그 ELK 이관, 5xx 즉시 통지, Grafana·Kibana 대시보드 구축</li>
+                  <li>커넥션 풀·Lambda 동시성 조정으로 API 최고 응답시간 약 70% 단축</li>
+                  <li>2020 AI 챔피언십(BC카드 과제) 본선 3위로 결선 진출 &ndash; 100GB 규모 데이터를 Spark로 처리</li>
+                  <li>RFM 기반 고객 분류 모델 개발</li>
                 </ul>
               </article>
             </div>
@@ -1812,24 +1891,34 @@
             <h3 class="column-title reveal">Education</h3>
             <div class="timeline">
               <article class="tl-item reveal">
-                <p class="tl-date">2024 &mdash; 2026</p>
+                <p class="tl-date">2024.03 &mdash; 2026.02</p>
                 <h3>M.S. in Aerospace Engineering</h3>
                 <p class="tl-org">KAIST</p>
-                <p>Machine Learning과 CFD(Computational Fluid Dynamics)를 접목한 물리 기반 딥러닝 모델 연구로 석사 학위 취득</p>
+                <p>신경망 연산자 기반 풍력터빈 후류 예측 연구로 석사 학위 취득 &middot; Physics of Fluids 제1저자 논문 2편</p>
               </article>
 
               <article class="tl-item reveal">
-                <p class="tl-date">2017 &mdash; 2024</p>
+                <p class="tl-date">2017.03 &mdash; 2024.02</p>
                 <h3>B.S. in Mechanical Engineering</h3>
                 <p class="tl-org">Korea University</p>
                 <p>기계공학부 졸업</p>
               </article>
 
               <article class="tl-item reveal">
-                <p class="tl-date">2014 &mdash; 2017</p>
+                <p class="tl-date">2014.03 &mdash; 2017.01</p>
                 <h3>High School Diploma</h3>
                 <p class="tl-org">Korea Digital Media High School</p>
                 <p>해킹방어과 13기</p>
+              </article>
+            </div>
+
+            <h3 class="column-title reveal" style="margin-top: 48px;">Military Service</h3>
+            <div class="timeline">
+              <article class="tl-item reveal">
+                <p class="tl-date">2020.05 &mdash; 2022.04</p>
+                <h3>IT 산업기능요원 (보충역)</h3>
+                <p class="tl-org">소집해제</p>
+                <p>더매니저(주), 카카오헬스케어 재직 중 복무</p>
               </article>
             </div>
           </div>
@@ -1883,15 +1972,12 @@
             </div>
             <div class="project-body">
               <h3>MDwalks EXI Cardio &ndash; 심근경색 예측 모델</h3>
-              <p>365일 내 심근경색 발생을 예측하는 의료 AI 모델입니다. 방대한 의료 데이터를 분석하여 정확한 예측 모델을 개발했으며, 실제 의료 현장에서 활용 가능한 솔루션입니다.</p>
-              <ul class="tag-list"><li>Medical AI</li><li>Prediction</li><li>Python</li></ul>
+              <p>365일 내 심근경색 발생을 예측하는 의료 AI 모델을 단독으로 담당했습니다. SQL 중심 최적화로 12시간 걸리던 전처리를 30분으로 줄였고, Monte Carlo 시뮬레이션으로 임상시험 통과 확률을 산출해 C-level 의사결정 근거를 제공했습니다.</p>
+              <ul class="tag-list"><li>LightGBM</li><li>PostgreSQL</li><li>Pandas</li><li>Monte Carlo</li></ul>
               <div class="project-links">
-                <a href="https://blog.linewalks.com/archives/7595" target="_blank" rel="noopener">
-                  <i class="fa-solid fa-file-lines" aria-hidden="true"></i> Overview
-                </a>
-                <a href="https://github.com/hd132620" target="_blank" rel="noopener">
-                  <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
-                </a>
+                <span class="project-private">
+                  <i class="fa-solid fa-lock" aria-hidden="true"></i> 사내 프로젝트 &middot; 비공개
+                </span>
               </div>
             </div>
           </article>
@@ -1902,17 +1988,46 @@
               <i class="fa-solid fa-database" aria-hidden="true"></i>
             </div>
             <div class="project-body">
-              <h3>고객 수요 예측 시스템</h3>
-              <p>테이블매니저에서 개발한 종합적인 데이터 인프라와 ML 시스템입니다. AWS EC2, Elasticsearch, RFM 모델을 활용하여 고객 행동을 분석하고 수요를 예측하는 솔루션입니다.</p>
-              <ul class="tag-list"><li>AWS EC2</li><li>Elasticsearch</li><li>RFM</li></ul>
+              <h3>예약 수요 예측 모델</h3>
+              <p>고객사의 향후 7일 주문 수를 예측하는 서비스를 단독으로 담당했습니다. EC2·Lambda로 전처리–학습–추론–저장 파이프라인을 자동화하고 ELK로 장애를 통지했으며, 관리자 대시보드와 사용자 화면까지 개발했습니다. 해당 기술은 사내 특허로 등록되었습니다.</p>
+              <ul class="tag-list"><li>LightGBM</li><li>Keras</li><li>AWS EC2·Lambda</li><li>ELK</li></ul>
               <div class="project-links">
-                <a href="https://github.com/hd132620" target="_blank" rel="noopener">
-                  <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
-                </a>
                 <a href="https://hd132620.tistory.com/1" target="_blank" rel="noopener">
                   <i class="fa-solid fa-pen-nib" aria-hidden="true"></i> Blog
                 </a>
+                <span class="project-private">
+                  <i class="fa-solid fa-lock" aria-hidden="true"></i> 저장소 비공개
+                </span>
               </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-cat="data" style="--c1:#0F766E; --c2:#14B8A6;">
+            <div class="project-cover">
+              <span class="cover-tag">Backend</span>
+              <i class="fa-solid fa-server" aria-hidden="true"></i>
+            </div>
+            <div class="project-body">
+              <h3>예약 플랫폼 서버</h3>
+              <p>예약 솔루션 &lsquo;테이블매니저&rsquo; 백엔드에서 만족도조사 기능과 CS 일일 리포트 자동화를 개발했습니다. 로그를 ELK로 이관해 5xx 에러를 즉시 통지하고 Grafana·Kibana 대시보드를 구축했으며, 커넥션 풀과 Lambda 동시성을 조정해 API 최고 응답시간을 약 70% 단축했습니다.</p>
+              <ul class="tag-list"><li>Node.js</li><li>TypeScript</li><li>MongoDB</li><li>AWS Lambda</li></ul>
+              <div class="project-links">
+                <span class="project-private">
+                  <i class="fa-solid fa-lock" aria-hidden="true"></i> 사내 프로젝트 &middot; 비공개
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-cat="ai" style="--c1:#B45309; --c2:#D97706;">
+            <div class="project-cover">
+              <span class="cover-tag">Competition</span>
+              <i class="fa-solid fa-trophy" aria-hidden="true"></i>
+            </div>
+            <div class="project-body">
+              <h3>2020 AI 챔피언십 &ndash; BC카드 과제</h3>
+              <p>업종별 단골 고객을 정의·모델링하고 매출에 미치는 영향을 분석했습니다. 100GB 규모의 데이터를 처리하기 위해 Spark를 단기간에 익혀 전처리·실험에 적용했고, 예선 통과 후 본선 3위로 결선에 진출했습니다.</p>
+              <ul class="tag-list"><li>Spark</li><li>Scala</li><li>LightGBM</li><li>Docker</li></ul>
             </div>
           </article>
 
@@ -1956,15 +2071,32 @@
             </div>
           </article>
 
+          <article class="project-card reveal" data-cat="sim" style="--c1:#0C4A6E; --c2:#0284C7;">
+            <div class="project-cover">
+              <span class="cover-tag">CFD Solver</span>
+              <i class="fa-solid fa-water" aria-hidden="true"></i>
+            </div>
+            <div class="project-body">
+              <h3>cfd_basics &ndash; 2D 유체 솔버</h3>
+              <p>외부 프레임워크 없이 C로 2D 유체 솔버를 구현했습니다. 격자 설정·유동 계산·선형 솔버를 모듈로 분리하고, 자체 솔버와 PETSc 연동 버전을 비교하며 매 스텝 NaN·발산을 자체 검증합니다. (KAIST, 2025)</p>
+              <ul class="tag-list"><li>C</li><li>PETSc</li><li>MPI</li><li>ParaView</li></ul>
+              <div class="project-links">
+                <a href="https://github.com/hd132620/cfd_basics" target="_blank" rel="noopener">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
           <article class="project-card reveal" data-cat="sim" style="--c1:#1D4ED8; --c2:#0EA5E9;">
             <div class="project-cover">
               <span class="cover-tag">Physics</span>
               <i class="fa-solid fa-wave-square" aria-hidden="true"></i>
             </div>
             <div class="project-body">
-              <h3>물리 시뮬레이션 프로젝트</h3>
-              <p>Python(NumPy, Matplotlib)을 활용한 자유낙하 시뮬레이터와 C++/ROOT 라이브러리를 이용한 강제조화진동 시뮬레이션입니다. 수치해석과 물리학적 모델링에 중점을 두었습니다.</p>
-              <ul class="tag-list"><li>NumPy</li><li>C++</li><li>ROOT</li></ul>
+              <h3>물리 시뮬레이터 (자유낙하 · 진자)</h3>
+              <p>자유낙하 모델을 가변중력·항력·표준대기(ISA)까지 단계적으로 고도화하고, 비선형 강제 감쇠 진자를 연립 ODE로 변환해 RK4 적분기를 구현했습니다. 스카이다이빙 실측 기록과 대조해 검증하고 오일러법의 오차 누적을 분석했습니다.</p>
+              <ul class="tag-list"><li>Python</li><li>C++11</li><li>RK4</li><li>CERN ROOT</li></ul>
               <div class="project-links">
                 <a href="https://github.com/hd132620/FallingSimulator" target="_blank" rel="noopener">
                   <i class="fa-solid fa-calculator" aria-hidden="true"></i> Falling Simulator
@@ -2003,8 +2135,8 @@
             </div>
             <div class="project-body">
               <h3>Bezier Practice &ndash; 그래픽스 프로그래밍</h3>
-              <p>OpenGL에서 Bezier curved surface를 그리기 위한 클래스 모음입니다. C++을 활용한 3D 그래픽스 프로그래밍과 수학적 곡선 모델링을 구현했습니다.</p>
-              <ul class="tag-list"><li>OpenGL</li><li>C++</li><li>3D Graphics</li></ul>
+              <p>고려대학교 학부연구생으로 베지어 곡선 기반 비행기 날개 곡면을 렌더링하는 C++ 클래스를 설계했습니다. 곡선을 폭 방향으로 샘플링해 격자 정점을 만들고 GPU 버퍼용 배열로 평탄화했습니다.</p>
+              <ul class="tag-list"><li>C++</li><li>OpenGL</li><li>GLM</li></ul>
               <div class="project-links">
                 <a href="https://github.com/hd132620/BezierPractice" target="_blank" rel="noopener">
                   <i class="fa-solid fa-cube" aria-hidden="true"></i> Graphics
@@ -2048,11 +2180,11 @@
             <div class="skill-head">
               <i class="fa-solid fa-code" aria-hidden="true"></i>
               <h3>Programming &amp; Development</h3>
-              <span class="skill-count">13</span>
+              <span class="skill-count">15</span>
             </div>
             <ul class="skill-tags">
-              <li>Python</li><li>C/C++</li><li>Java</li><li>JavaScript</li>
-              <li>TypeScript</li><li>HTML/CSS</li><li>React Native</li><li>Node.js</li>
+              <li>Python</li><li>C/C++</li><li>Java</li><li>Scala</li><li>JavaScript</li>
+              <li>TypeScript</li><li>HTML/CSS</li><li>React Native</li><li>AngularJS</li><li>Node.js</li>
               <li>Express.js</li><li>Flask</li><li>JavaFX</li><li>OpenGL</li><li>CUDA</li>
             </ul>
           </article>
@@ -2060,14 +2192,15 @@
           <article class="skill-card reveal" style="--i:2">
             <div class="skill-head">
               <i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>
-              <h3>Tools &amp; Infrastructure</h3>
-              <span class="skill-count">14</span>
+              <h3>Data &amp; Infrastructure</h3>
+              <span class="skill-count">20</span>
             </div>
             <ul class="skill-tags">
-              <li>AWS EC2</li><li>Elasticsearch</li><li>Docker</li><li>Git</li>
-              <li>GitHub</li><li>PostgreSQL</li><li>MySQL</li><li>Linux</li>
-              <li>Ubuntu</li><li>Vim</li><li>VS Code</li><li>Jupyter</li>
-              <li>Anaconda</li><li>LaTeX</li>
+              <li>AWS EC2</li><li>AWS Lambda</li><li>AWS S3</li><li>Spark</li>
+              <li>Elasticsearch</li><li>Kibana</li><li>Grafana</li><li>MongoDB</li>
+              <li>PostgreSQL</li><li>MySQL</li><li>Docker</li><li>Git</li>
+              <li>GitHub</li><li>Linux</li><li>Ubuntu</li><li>Vim</li>
+              <li>VS Code</li><li>Jupyter</li><li>Anaconda</li><li>LaTeX</li>
             </ul>
           </article>
 
@@ -2075,11 +2208,12 @@
             <div class="skill-head">
               <i class="fa-solid fa-square-root-variable" aria-hidden="true"></i>
               <h3>Computational &amp; Scientific</h3>
-              <span class="skill-count">14</span>
+              <span class="skill-count">17</span>
             </div>
             <ul class="skill-tags">
               <li>MATLAB</li><li>ParaView</li><li>PETSc</li><li>OpenMPI</li>
-              <li>MPICH</li><li>Slurm</li><li>ROOT</li><li>CFD</li>
+              <li>MPICH</li><li>Slurm</li><li>ROOT</li><li>CFD</li><li>LES</li>
+              <li>RK4 / ODE Integration</li><li>Monte Carlo Simulation</li>
               <li>Numerical Analysis</li><li>Optimization Theory</li><li>Convex Optimization</li>
               <li>Distributed Training</li><li>PyTorch DDP</li><li>FSDP</li>
             </ul>
